@@ -1,90 +1,62 @@
-# Hi, I'm Sachin.S👋
+# Hi, I'm Sachin S 👋
 
-### GenAI & Agentic AI Developer | RPA UiPath Consultant
+### GenAI & Agentic AI Developer | LLM Evaluation | UiPath RPA
 
-I'm an automation-to-AI engineer with **7.5+ years of experience as an RPA Developer** and **3+ years working with Python, GenAI, and Agentic AI**. I bridge traditional process automation with modern LLM-powered systems — building agents that don't just follow rules, but reason, plan, and act.
+I'm an automation-to-AI engineer with **7.5+ years as an RPA Developer** and **3+ years in Python, GenAI, and Agentic AI**. I build LLM agents that reason, plan, and act, and I measure whether they actually work, using golden datasets, retrieval metrics, and LLM-as-judge evals.
 
 ---
 
-### 🚀 What I Do
+### 🚀 What I do
 
-- 🤖 **Agentic AI Development** — building tool-using, multi-step agents with **LangGraph** (state graphs, conditional routing, tool calling)
-- 🔗 **LLM Application Engineering** — RAG pipelines, structured output generation, dynamic prompting, and chain architectures with **LangChain**
-- ⚙️ **RPA & Process Automation** — end-to-end automation design and delivery as a **Certified UiPath RPA Developer**
+- 🤖 **Agentic AI:** tool-using, multi-step agents with **LangGraph** (state graphs, conditional routing, tool calling) and **Agno** (multi-agent teams)
+- 🔗 **LLM applications:** RAG pipelines, structured outputs, dynamic prompting, and chain architectures with **LangChain**
+- 🧪 **LLM evaluation:** synthetic golden datasets, retriever metrics (Contextual Recall / Precision), LLM-as-judge, and tracing with **DeepEval** and **LangSmith**
+- ⚙️ **RPA & process automation:** end-to-end delivery as a **Certified UiPath RPA Developer**
 
+---
+
+### 🧪 Featured: LLM Evaluation
+
+| Project | What it shows |
+|---|---|
+| [**RAG Retriever Evals with DeepEval**](https://github.com/sachinShettys90/RAG_Evals_Deepeval) | Synthetic golden dataset + Contextual Recall/Precision on a YouTube-transcript RAG. Tuned chunking and added a reranker, raising average recall from **0.90 to 0.99** across experiments. |
+| [**LLM Chatbot with Tool Calling**](https://project3llmchatbot-kbggeqcsq6wgsuoddvrug6.streamlit.app/) | Every response is traced in LangSmith and scored automatically (heuristic checks + LLM-as-judge). |
+
+---
+
+### 🧩 Projects
+
+| Project | Description | Stack |
+|---|---|---|
+| [**LLM Chatbot with Tool Calling**](https://project3llmchatbot-kbggeqcsq6wgsuoddvrug6.streamlit.app/) | Streaming chatbot that decides on its own when to search the web, fetch live stock prices, or calculate. Multi-conversation memory with SQLite checkpointing and auto-generated titles. | LangGraph, LangChain, OpenAI, Streamlit, SQLite, LangSmith |
+| **YouTube Chatbot with RAG** | Retrieval-augmented chatbot using LangChain's Runnable architecture to answer questions over YouTube video content. | LangChain, Chroma, OpenAI |
+| [**Expense Tracker MCP Server**](https://expense-tracker-sachin-mcp-serv.fastmcp.app/mcp) | Track expenses, budgets, and income through natural-language chat with Claude or any MCP client. Hosted on FastMCP Cloud. | FastMCP, Python |
+| **MCP Client Demo Agent** | One LangChain agent connected to two MCP servers at once: a local stdio server and the remote HTTP/OAuth expense server above. The LLM picks tools from either. | LangChain, MCP |
+| [**AI Data Analyst Agent**](https://eui8mbwzamzrrtyvegmwkh.streamlit.app/) | Upload CSV/Excel files and analyze them with natural-language questions, no SQL needed. Traced with LangSmith. | Agno, OpenAI, Pandas, DuckDB, Streamlit |
+| [**AI Research Agent**](https://76neyq2bh9dkojsxeewb6o.streamlit.app/) | Multi-agent research app: specialized agents for web search, HackerNews, and article extraction combine findings into one structured answer. | Agno Teams, Streamlit |
+| **Insurance Premium Predictor** | End-to-end ML system predicting a premium category (Low / Medium / High) from health, lifestyle, and demographic data. | scikit-learn, FastAPI, Streamlit |
 
 ---
 
 ### 🛠️ Tech Stack
 
-`Python` · `LangChain` · `LangGraph` · `LangSmith`  · `UiPath` · `FastAPI` · `Docker` · `Pydantic` · `RAG` · `Vector Databases` · `FastMCP` · `MCPClient`
-
----
-
-### 🧩 Featured Projects
-
-- **YouTube Chatbot with RAG (Runnable Chains)** — a retrieval-augmented chatbot built using LangChain's Runnable architecture to answer questions over YouTube video content.
-
-- **Insurance Premium Predicto(ML Model implementation)** r-An end-to-end machine learning system that predicts a user's insurance premium category (Low / Medium / High) from health, lifestyle, and demographic data — built with a scikit-learn classification pipeline, served through a FastAPI backend, and consumed via a Streamlit frontend.
-
-- **LLM Chatbot with Tool Calling**
-  **Live demo:** [project3llmchatbot.streamlit.app] https://project3llmchatbot-kbggeqcsq6wgsuoddvrug6.streamlit.app/)
-
-  A persistent, streaming AI chatbot built with **LangGraph** and **Streamlit**. It uses tool calling to decide on its own when to search the web, fetch live stock prices, or run calculations, and its conversations are      saved so they survive restarts.
-
-  **Features**
-    - **Tool calling (LangGraph agent loop):** DuckDuckGo web search, Alpha Vantage live stock quotes, and a calculator tool
-    - **Streaming responses** with live "tool in use" indicators
-    - **Multi-conversation memory:** SQLite checkpointing, sidebar with auto-generated titles, and delete support
-    - **Observability:** LangSmith tracing plus automated evaluation of every response (heuristic checks and LLM-as-judge)
-
-    **Tech stack:** Python, LangGraph, LangChain, OpenAI, Streamlit, SQLite, LangSmith
-
-- **MCP**
-    - **Smart Personal Finance Tracker- FastMCP implementation**
-
-        Live server (hosted on FastMCP Cloud): https://expense-tracker-sachin-mcp-serv.fastmcp.app/mcp
-
-        An MCP server that lets you track expenses, budgets, and income directly through natural-language chat with Claude (or any MCP-compatible client) — no spreadsheet required.
-
-    - **Built MCP client Demo Agent**
-        A small demo client that connects a single LangChain agent to two different MCP servers at once —
-        one running locally over stdio(math_localserver), one hosted remotely over HTTP with OAuth(https://expense-tracker-sachin-mcp-serv.fastmcp.app/mcp) 
-        and lets an LLM pick and call tools from either, transparently.
----
-
-* **AI Agents**
-
-  * **AI Data Analyst Agent — Agno + OpenAI**
-
-    Live Demo: https://eui8mbwzamzrrtyvegmwkh.streamlit.app/
-
-    An AI-powered Data Analyst Agent that allows users to upload CSV/Excel datasets and analyze them using natural-language questions — no SQL expertise required.
-
-    Built with **Agno, OpenAI, Pandas, DuckDB and Streamlit**, with **LangSmith** integrated for agent tracing, observability and debugging.
-
-  * **AI Research Agent — Multi-Agent Workflow**
-    
-     Live Demo: https://76neyq2bh9dkojsxeewb6o.streamlit.app/
-
-    A multi-agent research application built with **Agno Teams** that uses specialized agents for web search, HackerNews research and article extraction.
-
-    The agents independently gather information from different sources and combine their findings into a structured research response, providing an interactive Streamlit-based research experience.
+**Agents & LLM:** `Python` `LangChain` `LangGraph` `Agno` `OpenAI` `FastMCP` `MCP Client`
+**RAG:** `ChromaDB` `Vector Databases` `sentence-transformers`
+**Evals & Observability:** `DeepEval` `LangSmith` `pytest` `LLM-as-judge`
+**Backend & Deploy:** `FastAPI` `Pydantic` `Streamlit` `Docker`
+**Automation:** `UiPath`
 
 ---
 
 ### 📈 Currently Learning
 
-Deepening my expertise in **agentic AI systems** — multi-agent orchestration, evaluation-driven development, and deploying LLM agents to production with FastAPI, MCP and Docker.
+Evaluation-driven development for agents: agent and tool-call evals, regression gates in CI, multi-agent orchestration, and deploying LLM agents to production with FastAPI, MCP, and Docker.
 
 ---
 
 ### 📫 Let's Connect
 
-- 💼 LinkedIn: https://www.linkedin.com/in/sachin-shetty-5b476723b/
-- ✉️ Email:sachinshettyss85@gmail.com
-- 🌐 Portfolio: https://github.com/sachinShettys90
+- 💼 [LinkedIn](https://www.linkedin.com/in/sachin-shetty-5b476723b/)
+- ✉️ sachinshettyss85@gmail.com
 
----
-
-⭐️ *Open to opportunities in Agentic AI / GenAI Engineering and RPA-to-AI transformation projects.*
+⭐️ *Open to opportunities in Agentic AI / GenAI Engineering, LLM Evaluation, and RPA-to-AI transformation projects.*
