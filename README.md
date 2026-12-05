@@ -19,7 +19,7 @@ I'm an automation-to-AI engineer with **7.5+ years as an RPA Developer** and **3
 
 | Project | What it shows |
 |---|---|
-| [**RAG Retriever Evals with DeepEval**](https://github.com/sachinShettys90/RAG_Evals_Deepeval) | Synthetic golden dataset + Contextual Recall/Precision on a YouTube-transcript RAG. Tuned chunking and added a reranker, raising average recall from **0.90 to 0.99** across experiments. |
+| [**RAG Retriever Evals with DeepEval**](https://github.com/sachinShettys90/RAG_Evals_Deepeval) |[DeepEval website for reference](https://deepeval.com/docs/introduction)  Synthetic golden dataset + Contextual Recall/Precision on a YouTube-transcript RAG. Tuned chunking and added a reranker, raising average recall from **0.90 to 0.99** across experiments. |
 | [**LLM Chatbot with Tool Calling**](https://project3llmchatbot-kbggeqcsq6wgsuoddvrug6.streamlit.app/) | Every response is traced in LangSmith and scored automatically (heuristic checks + LLM-as-judge). |
 
 ---
